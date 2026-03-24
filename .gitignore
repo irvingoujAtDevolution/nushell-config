@@ -1,0 +1,20 @@
+# Nushell generated files
+history.txt
+history.sqlite3
+history.sqlite3-shm
+history.sqlite3-wal
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
